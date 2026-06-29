@@ -4,7 +4,7 @@ const gu_header = `
 <header class="fk-header">
   <a class="fk-header__logo" href="/" tabindex="0">
     <img class="fk-header__logoImage" src="/assets/images/logo01.png" alt="藤島建設のロゴ">
-    <h1 class="fk-header__logoText"><img src="/assets/images/logo_text01.svg" alt="藤島建設"></h1>
+    <p class="fk-header__logoText"><img src="/assets/images/logo_text01.svg" alt="藤島建設"></p>
   </a>
 
   <ul class="fk-header__navList">
@@ -47,8 +47,8 @@ const gu_header = `
       </ul>
     </nav>
     <ul class="fk-overlay__headerSnsIcons">
-      <li><a href="tel:0428147770" tabindex="0"><img src="/assets/images/icon_phone.png" alt="電話のアイコン"></a></li>
-      <li><a href="mailto:k.fujishima7@gmail.com" tabindex="0"><img src="/assets/images/icon_mail.png" alt="メールのアイコン"></a></li>
+      <li><a href="tel:09084875596" tabindex="0"><img src="/assets/images/icon_phone.png" alt="電話のアイコン"></a></li>
+      <li><a href="mailto:air_mikio@yahoo.co.jp" tabindex="0"><img src="/assets/images/icon_mail.png" alt="メールのアイコン"></a></li>
       <li><a href="https://maps.app.goo.gl/SU541CJcujF9QgGe9" tabindex="0"><img src="/assets/images/icon_map.png" alt="グーグルマップのアイコン"></a></li>
     </ul>
     <p class="fk-overlay__headerCompanyName">有限会社&nbsp;藤島建設</p>
@@ -77,8 +77,8 @@ const gu_footer = `
     
     <div class="fk-footer__nav">
       <ul class="fk-footer__navSns">
-        <li><a href="tel:0428147770" tabindex="0"><img src="/assets/images/icon_phone_w.png" alt="電話のアイコン"></a></li>
-        <li><a href="mailto:k.fujishima7@gmail.com" tabindex="0"><img src="/assets/images/icon_mail_w.png" alt="メールのアイコン"></a></li>
+        <li><a href="tel:09084875596" tabindex="0"><img src="/assets/images/icon_phone_w.png" alt="電話のアイコン"></a></li>
+        <li><a href="mailto:air_mikio@yahoo.co.jp" tabindex="0"><img src="/assets/images/icon_mail_w.png" alt="メールのアイコン"></a></li>
         <li><a href="https://maps.app.goo.gl/SU541CJcujF9QgGe9" tabindex="0"><img src="/assets/images/icon_map_w.png" alt="グーグルマップのアイコン"></a></li>
       </ul>
       <ul class="fk-footer__navList">
@@ -86,7 +86,7 @@ const gu_footer = `
           <a href="/greeting/" tabindex="0">ご挨拶</a>
         </li>
         <li>
-          <a href="/example/" tabindex="0">施行例</a>
+          <a href="/example/" tabindex="0">施工例</a>
         </li>
         <li>
           <a href="/company/" tabindex="0">会社概要</a>
