@@ -1,8 +1,8 @@
 {
-  "name": "test",
+  "name": "fujishima-kensetsu-website",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "有限会社 藤島建設 コーポレートサイト",
+  "main": "index.html",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
